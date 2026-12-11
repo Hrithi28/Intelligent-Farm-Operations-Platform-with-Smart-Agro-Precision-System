@@ -1,0 +1,46 @@
+MIT License
+
+Copyright (c) 2026 Hrithika S.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+
+About this project
+
+FarmVerse Nexus (Intelligent Farm Operations Platform with Smart Agro Precision
+System) is a farm management platform built with a Spring Boot backend, a React
+frontend and a FastAPI-based AI assistant. It helps farm owners, administrators
+and field workers manage farms, plots, crop cycles, irrigation, inventory,
+equipment, labour, budgets and weather information from a single dashboard.
+
+The above MIT License applies to all source code, documentation and other
+original material in this repository, unless a file states otherwise.
+
+Third-party components
+
+This project depends on third-party libraries and services, including Spring
+Boot, React, Vite, FastAPI, Apache POI, OpenPDF, the Open-Meteo weather API and
+the Groq API. These components are not covered by this license and remain
+subject to their own licenses and terms of use. Users are responsible for
+complying with those terms, including obtaining any API keys required.
+
+Contact
+
+For questions about this project or its license, contact Hrithika S.
